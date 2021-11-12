@@ -1,8 +1,10 @@
 Welcome to the CoinCarGame wiki!
+This project is developed by HTML & javaScript
 
 # 2021 Computer Graphics - Coin Car Game
 **This project is a term-project of computer graphics classes,   
 and its object is to improve programming skills and ability to cooperate with members.**
+
 
 
 ![capture](https://user-images.githubusercontent.com/82637076/141464858-25b8c2ae-bb77-4a11-8a99-ea8cde14aa55.PNG)
