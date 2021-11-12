@@ -1,4 +1,4 @@
-Welcome to the CoinCarGame wiki!
+Welcome to the CoinCarGame wiki!  
 This project is developed by HTML & javaScript
 
 # 2021 Computer Graphics - Coin Car Game
