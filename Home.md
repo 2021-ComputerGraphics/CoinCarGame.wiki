@@ -33,8 +33,6 @@ and its object is to improve programming skills and ability to cooperate with me
 
 ## References
 - **"http://** 
-  - 
-
 
 ## Team members & roles
 - **201933089 장준 : junnim123@naver.com** 
