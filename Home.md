@@ -44,11 +44,11 @@ We used HTML & javaScript.**
 
 ## Team members & roles
 - **201933089 장준 : junnim123@naver.com** 
-  - **Role : Map**  
+  - **Role : Animation(Map, object implementation), physics (engine)**  
 - **201935034 김한결 : hannn0414@naver.com** 
-  - **Role : Coin** 
+  - **Role : Animation(Coin object implementation, Collision)** 
 - **201935042 문혜정 : buty1013@naver.com**
-  - **Role : Map**  
+  - **Role : Animation(Map, object implementation), physics (engine)**  
 - **201935117 임수이 : sylim9387@naver.com**  
-  - **Role : Time & Score** 
+  - **Role : Interface(Implementation of  time, score management logic)** 
 
