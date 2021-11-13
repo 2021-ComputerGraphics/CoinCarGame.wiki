@@ -33,11 +33,14 @@ We used HTML & javaScript.**
 
 **Then you can see the above image in your window. Let's play the game!**
 
-## Issues
-- **Coin reset..** 
-
 ## References
-- **"http://..** 
+[Joystick & Camera](https://codepen.io/FRADAR/pen/XWgdaGR)
+
+[Coin collision & Collision sound](https://velog.io/@9rganizedchaos/Three.js-journey-%EA%B0%95%EC%9D%98%EB%85%B8%ED%8A%B8-20)
+
+[Collision detection](https://velog.io/@9rganizedchaos/Three.js-journey-%EA%B0%95%EC%9D%98%EB%85%B8%ED%8A%B8-20)
+
+[cannon.js library](https://github.com/schteppe/cannon.js?files=1)
 
 ## Team members & roles
 - **201933089 장준 : junnim123@naver.com** 
