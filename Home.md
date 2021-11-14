@@ -29,7 +29,7 @@ We used HTML & javaScript.**
 
 - **4. Run the "web server url".**
 
-- **5. get into "..\carGame\CoinCarRacing\carGame"**
+- **5. get into "..\CG_termProject_teamD\CoinCarRacing\carGame"**
 
 **Then you can see the above image in your window. Let's play the game!**
 
